@@ -1,0 +1,243 @@
+/* General Styles */
+.nav {
+    font-family:Georgia, 'Times New Roman', Times, serif;
+    color: rgb(0, 66, 0);
+    display: flex;
+    justify-content: center;
+}
+
+a {
+    text-decoration: none;
+    color: cornsilk;
+    background-color: rgb(0, 66, 0);
+    margin: 5px;
+    border: 5px solid rgb(0, 66, 0);
+    
+}
+
+.title {
+    font-family:Georgia, 'Times New Roman', Times, serif;
+    font-size: 30px;
+    color: rgb(0, 66, 0);
+    text-align: center;
+}
+
+.header{
+    border: 2px solid rgb(0, 66, 0);
+
+}
+
+.body{
+    background-color:cornsilk;
+}
+
+h2{
+    font-family:Georgia, 'Times New Roman', Times, serif;
+    font-size: 20px;
+    color: rgb(0, 66, 0);
+    text-align: center;
+}
+
+.fishinfo{
+    font-family:Georgia, 'Times New Roman', Times, serif;
+    font-size: 20px;
+    color: rgb(0, 66, 0);
+    text-align: left;
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) minmax(0, 550px);
+    grid-template-areas:
+        "title image"
+        "description image";
+    align-items: center;
+    gap: 0 20px;
+    padding: 10px; 
+    border-color: rgb(0, 66, 0); 
+    border-width: 2px; 
+    border-style: solid;
+    margin: 10px 0;
+}
+
+.fishinfo h3{
+    grid-area: title;
+}
+
+.fishinfo p{
+    grid-area: description;
+}
+
+.fishimg{
+    grid-area: image;
+    display:block;
+    height: 200px;
+    width:450px;
+    max-width: 100%;
+    box-sizing: border-box;
+    object-fit: contain;
+    padding: 5px;
+    justify-self: end;
+}
+
+@media (max-width: 900px){
+    .fishinfo{
+        grid-template-columns: minmax(0, 1fr);
+        grid-template-areas:
+            "title"
+            "description"
+            "image";
+    }
+
+    .fishimg{
+        justify-self: center;
+    }
+}
+
+/* Match Game Styles */
+.match-header {
+    display: flex;
+    justify-content: center;
+    gap: 150px;
+    font-size: 25px;
+    margin-bottom: 10px;
+    color: rgb(0, 66, 0);
+    font-family:Georgia, 'Times New Roman', Times, serif;
+}
+
+.match-instructions {
+    text-align: center;
+    font-size: 18px;
+    margin-bottom: 10px;
+    color: rgb(0, 66, 0);
+    font-family:Georgia, 'Times New Roman', Times, serif;
+}
+
+/* Layout of Match Game */
+.match-wrapper {
+    display: flex;
+    justify-content: center;
+    gap: 150px;
+    margin-top: 30px;
+    align-items: flex-start;
+}
+
+/* Columns for Images and Names */
+.match-column {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 15px;
+}
+
+/* Image Styling for Match the Species */
+.match-img {
+  width: 550px;  
+  height: 300px;  
+  object-fit: cover;  
+  border: 2px solid rgb(0, 66, 0);  
+}
+
+/* Fish Name Styling */
+.match-name {
+    width: 160px;
+    padding: 10px;
+    border: 2px solid rgb(0, 66, 0);
+    background: cornsilk;
+    text-align: center;
+    cursor: pointer;
+    border-radius: 6px;
+}
+
+/* Styling for Selected Answer */
+.selected {
+    outline: 3px solid rgb(0, 108, 148);
+}
+
+/* Correct and Incorrect Feedback Styling */
+.correct {
+    background-color: green;
+    color: cornsilk;
+}
+
+.wrong {
+    background-color: red;
+    color: cornsilk;
+}
+
+#feedback {
+    margin-top: 20px;
+    font-size: 18px;
+    font-weight: bold;
+}
+
+/* Buttons */
+button {
+    margin-top: 20px;
+    padding: 10px 20px;
+    font-size: 16px;
+    cursor: pointer;
+    border-radius: 5px;
+}
+
+#submitBtn {
+    background-color: rgb(0, 66, 0);
+    color: cornsilk;
+    border: none;
+}
+
+#nextBtn {
+    background-color: rgb(0, 66, 0);
+    color: cornsilk;
+    border: none;
+    display: none;  /* Hidden initially */
+}
+
+@media (max-width: 900px) {
+    .match-wrapper {
+        flex-direction: column;
+        gap: 30px;
+    }
+}
+
+/*form styles*/
+.form-title{
+    font-family:Georgia, 'Times New Roman', Times, serif;
+    font-size: 30px;
+    color: rgb(0, 66, 0);
+    text-align: center;
+}
+
+.form{
+    font-family:Georgia, 'Times New Roman', Times, serif;
+    font-size: 20px;
+    color: rgb(0, 66, 0);
+    text-align: center;
+}
+
+.logheader{
+    font-family:Georgia, 'Times New Roman', Times, serif;
+    font-size: 18px;
+    color: rgb(0, 66, 0);
+    text-align: center;
+}
+
+.logbody{
+    font-family:Georgia, 'Times New Roman', Times, serif;
+    font-size: 15px;
+    color: rgb(0, 66, 0);
+    text-align: center;
+}
+
+.logtable{
+    border: 2px solid rgb(0, 66, 0);
+    border-collapse: collapse;
+    margin: 0 auto;
+    font-family:Georgia, 'Times New Roman', Times, serif;
+    font-size: 15px;
+    color: rgb(0, 66, 0);
+    text-align: center;
+}
+
+.logtable th,
+.logtable td {
+    border: 1px solid rgb(0, 66, 0);
+    padding: 8px 12px;
+}

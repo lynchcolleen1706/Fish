@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="fishstyle.css">
+    <title>Document</title>
+</head>
+
+<div class="header">
+<h1 class="title">Vermont Fishing Guide</h1>
+
+<h2>A place to track your fish, learn about different species, and discover new spots!</h2>
+
+<nav class="nav">
+    <a href="form.html">Log Catch</a> <a href="IDgame.html">ID Game</a> <a href="home.html">Home</a>
+</nav>
+</div>
+
+<body class = "body">
+    <h1 class = "form-title">Fishing Log</h1>
+    <table class="logtable">
+        <thead class="logheader">
+            <tr>
+                <th>Species</th>
+                <th>Location</th>
+                <th>Date</th>
+                <th>Length (inches)</th>
+                <th>Weight (lbs)</th>
+                <th>Notes</th>
+            </tr>
+        </thead>
+        <tbody class="logbody" id="catchLogTableBody">
+            <!-- Catch log entries will be dynamically added here -->
+        </tbody>
+    </table>
+
+<section>
+    <script src="fishsite.js"></script>
+</section>
+</body>
+</html>

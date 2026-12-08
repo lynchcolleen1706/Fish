@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="fishstyle.css">
+    <title>Document</title>
+</head>
+<div class = "header">
+<h1 class="title">Vermont Fishing Guide</h1>
+
+<nav class="nav">
+    <a href="home.html">Home</a> <a href="form.html">Log Catch</a> <a href="catchlog.html">Fishing Log</a>
+   </nav>
+</div>
+
+<body class="body">
+    <div class="match-center">
+
+        <h1 class="match-header">Match the Vermont Fish</h1>
+
+        <p class="match-instructions">
+            Choose the correct name for the fish shown. Click 'Submit' to check your answer. Click 'Next' to move on. Click 'Restart' to start over. Good luck!
+        </p>
+
+        <div class="match-wrapper">
+            <div class="match-column" id="image"></div>
+            <div class="match-column" id="options"></div>
+        </div>
+
+        <div class="mtsbuttonbox">
+
+            <div class="button-row">
+
+                <button id="submitBtn">Submit</button>
+
+                <button id="restartBtn" style="display:none;">
+                    Restart
+                </button>
+
+            </div>
+
+            <span id="matchScore"></span>
+
+            <p id="feedback"></p>
+
+            <button id="nextBtn" style="display: none;">
+                Next
+            </button>
+
+        </div>
+
+    </div>
+    <section>
+        <script src="fishsite.js"></script>
+    </section>
+</body>
+</html>

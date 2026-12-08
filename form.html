@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="fishstyle.css">
+    <title>Vermont Fishing</title>
+</head>
+
+<div class = "header">
+<h1 class="title">Vermont Fishing Guide</h1>
+<nav class="nav">
+    <a href="home.html">Home</a> <a href="IDgame.html">ID Game</a> <a href="catchlog.html">Fishing Log</a>
+   </nav>
+</div>
+<body class="body">
+    
+    <h1 class = "form-title">Log Your Catch!</h1>
+    <form id="catchForm" action="catchlog.html" method="GET" class="form">
+        <label for="species">Species</label>
+        <input type="text" id="species" name="species" required/>
+        <br></br>
+        <label for="location">Location</label>
+        <input type="text" id="location" name="location" required/>
+        <br></br>
+        <label for="date">Date</label>
+        <input type="date" id="date" name="date" required/>
+        <br></br>
+        <label for="length">Length (inches)</label>
+        <input type="number" id="length" name="length" step="any" />
+        <br></br>
+        <label for="weight">Weight (lbs)</label>
+        <input type="number" id="weight" name="weight" step="any" />
+        <br></br>
+        <label for="notes">Notes</label>
+        <textarea id="notes" name="notes"></textarea>
+        <br></br>
+        <input type="submit">
+    </form>
+
+<section>
+    <script src="fishsite.js"></script>
+</section>  
+</body>
+</html>
